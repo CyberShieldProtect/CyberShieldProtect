@@ -1,16 +1,13 @@
-## Hi there 👋
+# CyberShield 🛡️
+One cyber tip daily — DevOps, Cyber Security and Programming explained simply, practically, in 60 seconds.
 
-<!--
-**CyberShieldProtect/CyberShieldProtect** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📺 YouTube: https://www.youtube.com/@CyberShieldProtect
 
-Here are some ideas to get you started:
+## What I post
+- Git & GitHub practical commands
+- Docker, Kubernetes, CI/CD, Terraform
+- Linux fundamentals
+- Networking diagrams (OSI, DNS, TCP vs UDP)
+- Cyber security safety tips for everyone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+New Shorts daily + long practical lessons every week. Follow along and learn by doing.
