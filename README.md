@@ -11,3 +11,6 @@ One cyber tip daily — DevOps, Cyber Security and Programming explained simply,
 - Cyber security safety tips for everyone
 
 New Shorts daily + long practical lessons every week. Follow along and learn by doing.
+
+
+25 Dec: NAT Explained Simply is moving — 50 devices, one public IP https://youtube.com/shorts/rb59O80Fsec | New today: How a Website Opens https://youtu.be/eX4X0LqwPKg | Channel https://www.youtube.com/@CyberShieldProtect
