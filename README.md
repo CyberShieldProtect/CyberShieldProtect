@@ -17,3 +17,9 @@ New Shorts daily + long practical lessons every week. Follow along and learn by 
 
 26 Dec: DevOps Roadmap for Beginners — Learn Linux, Git, Docker and Kubernetes in the Right Order https://www.youtube.com/watch?v=9RGbo1E4vPs | For more informative videos, subscribe and follow me: https://www.youtube.com/@CyberShieldProtect
 
+
+## Latest lessons — 27 Dec 2026
+- Networking Interview Questions for Beginners (full lesson): https://youtu.be/vUoggA-HI_Q
+- Routing Table Explained Simply in 60 Seconds: https://youtube.com/shorts/xMUfITzOfzU
+- Linux Disk Check — df vs du: https://youtube.com/shorts/qNQd-EWaz7E
+More lessons: https://cybershieldprotect.github.io/ | For more informative videos, subscribe and follow me: https://www.youtube.com/@CyberShieldProtect
