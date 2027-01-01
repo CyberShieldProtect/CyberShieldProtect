@@ -23,3 +23,7 @@ New Shorts daily + long practical lessons every week. Follow along and learn by 
 - Routing Table Explained Simply in 60 Seconds: https://youtube.com/shorts/xMUfITzOfzU
 - Linux Disk Check — df vs du: https://youtube.com/shorts/qNQd-EWaz7E
 More lessons: https://cybershieldprotect.github.io/ | For more informative videos, subscribe and follow me: https://www.youtube.com/@CyberShieldProtect
+
+
+### 1 Jan 2027 — New video: Invoice Payment Fraud Explained
+The invoice is real, the bank account is fake — how invoice fraud works and the checks that stop it: https://www.youtube.com/watch?v=ru_R7R-Wosg | Channel: https://www.youtube.com/@CyberShieldProtect | Website: https://cybershieldprotect.github.io/
