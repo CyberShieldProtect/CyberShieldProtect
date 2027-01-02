@@ -27,3 +27,7 @@ More lessons: https://cybershieldprotect.github.io/ | For more informative video
 
 ### 1 Jan 2027 — New video: Invoice Payment Fraud Explained
 The invoice is real, the bank account is fake — how invoice fraud works and the checks that stop it: https://www.youtube.com/watch?v=ru_R7R-Wosg | Channel: https://www.youtube.com/@CyberShieldProtect | Website: https://cybershieldprotect.github.io/
+
+
+### 2 Jan 2027 — New video: Email From the Real Domain
+A phishing email can come from a real domain and still be fake — checks to run before you click or pay: https://youtu.be/8luQbgSMGlw | Channel: https://www.youtube.com/@CyberShieldProtect | Website: https://cybershieldprotect.github.io/
